@@ -44,5 +44,8 @@
         "express-conditional-middleware",
         "pino"
       ]
+    },
+    "overrides": {
+      "cross-spawn": "6.0.10"
     }
 }
